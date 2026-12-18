@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "id": "hotel-desk-offline-2.0.0",
+      "name": "Hotel-Desk-Offline-2.0.0.zip",
+      "label": "Hotel Desk Offline 2.0.0",
+      "size": 262932,
+      "cat": "hotel",
+      "catName": "פרויקט המלון",
+      "sha256": "14b59d318bf367222aa242f59ff4d70828496bea611850b8ad13bfabb67f31d7",
+      "url": "https://raw.githubusercontent.com/nmnachman-lab/hotel-desk-offline-updates/main/downloads/Hotel-Desk-Offline-2.0.0.zip.b64",
+      "date": "2026-12-18"
+    }
+  ]
+}
