@@ -1,14 +1,14 @@
 {
   "format": 1,
   "appId": "hotel-desk-offline",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "minEmbeddedVersion": "2.0.0",
-  "bundleUrl": "bundles/hotel-desk-2.0.4.json",
-  "bundleSha256": "de6f9e59d3ec2041bf1dcd159a1a54fe82c1f585150be64083a5ee0e25dac76c",
-  "bundleSize": 727116,
-  "publishedAt": "2026-12-27T22:16:51.220Z",
+  "bundleUrl": "bundles/hotel-desk-2.0.5.json",
+  "bundleSha256": "d53708c6755d2b23509a653ee7c400e168b9957cafb1a34fe1263ceff777b2c5",
+  "bundleSize": 728527,
+  "publishedAt": "2026-12-27T22:18:19.807Z",
   "notes": "בדיקת עדכון מיידית בלי המתנה",
-  "issuedAt": "2026-12-27T22:16:51.220Z",
-  "expiresAt": "2027-06-25T22:16:51.220Z",
-  "signature": "QXGVFEb8_cilNhFXrMtKsJ2UYg3d3qPLbaNgtsgPIWaapawGGOEhwg-0Hn7KNEEl9dhofPtxOwYqaJqPcXTVng"
+  "issuedAt": "2026-12-27T22:18:19.807Z",
+  "expiresAt": "2027-06-25T22:18:19.807Z",
+  "signature": "AJFPVuB9X1vJVEF_hUHWFhBiSOST14oBixelh2g1BD64kDEoJFf_BVcCa2mud4Ph8D7LSPrBua7SZ9HXb4-NXg"
 }
