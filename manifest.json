@@ -1,14 +1,14 @@
 {
   "format": 1,
   "appId": "hotel-desk-offline",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "minEmbeddedVersion": "2.0.0",
-  "bundleUrl": "bundles/hotel-desk-2.0.1.json",
-  "bundleSha256": "a8c8bcf2b35b259fdb4bb310d9e7caba4209aca50e8bc888309b2d0a575236be",
-  "bundleSize": 746753,
-  "publishedAt": "2026-12-27T16:06:58.170Z",
-  "notes": "צעדים ראשונים וגיבוי רק בהגדרות, בלי כפתור הזמנה חדשה בהזמנות, תאריך עברי ולועזי בלוח השנה, בלי חיפוש חדר, נעילת המכשיר הוסרה",
-  "issuedAt": "2026-12-27T16:06:58.170Z",
-  "expiresAt": "2027-06-25T16:06:58.170Z",
-  "signature": "oHr7lHCPqo7djidYGbp9ZxH1rnnzyXPgmGUS8brafqTSa46NFAC3qpvx7doRklm3NviXWlV-zz7YGErJLhJCsw"
+  "bundleUrl": "bundles/hotel-desk-2.0.2.json",
+  "bundleSha256": "7f4781aec454bf5c20ad62280420bfd1e2fa10f3c49b9e85fb7b4cac62329148",
+  "bundleSize": 739916,
+  "publishedAt": "2026-12-27T21:52:01.976Z",
+  "notes": "צ׳אטים והגדרות מסודרים בלי כפילויות והסברים מיותרים, פרופיל אחד לכל אחד, תגית מנהל בהירה",
+  "issuedAt": "2026-12-27T21:52:01.976Z",
+  "expiresAt": "2027-06-25T21:52:01.976Z",
+  "signature": "o4H9fnyXW-RxF925gFDCMcw7DHA08W0q7IddwzZrNmdGmSD8KiDRImOQc3E1Cj0mSIApqHEdTKYixRobR7UsNQ"
 }
