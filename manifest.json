@@ -1,14 +1,14 @@
 {
   "format": 1,
   "appId": "hotel-desk-offline",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "minEmbeddedVersion": "2.0.0",
-  "bundleUrl": "bundles/hotel-desk-2.0.3.json",
-  "bundleSha256": "7fd5c6b03c6038a97044085789153053b577a1854c988056b3d94d645f0de589",
-  "bundleSize": 725675,
-  "publishedAt": "2026-12-27T22:13:04.689Z",
-  "notes": "בלי תשלומים, בלי סימני וי, מנהל רק ליד הפרופיל, סרגל עליון דק יותר, צוות ועריכת פרופיל מסודרים",
-  "issuedAt": "2026-12-27T22:13:04.689Z",
-  "expiresAt": "2027-06-25T22:13:04.689Z",
-  "signature": "86el5V7v4Mr2S83IwSy9LtglzeBL8FS3iwG2Z-8u2NxMjB0WqnT80lx9UaOECMEC9AgH4a9gBo9wHE4iNnJsvA"
+  "bundleUrl": "bundles/hotel-desk-2.0.4.json",
+  "bundleSha256": "de6f9e59d3ec2041bf1dcd159a1a54fe82c1f585150be64083a5ee0e25dac76c",
+  "bundleSize": 727116,
+  "publishedAt": "2026-12-27T22:16:51.220Z",
+  "notes": "בדיקת עדכון מיידית בלי המתנה",
+  "issuedAt": "2026-12-27T22:16:51.220Z",
+  "expiresAt": "2027-06-25T22:16:51.220Z",
+  "signature": "QXGVFEb8_cilNhFXrMtKsJ2UYg3d3qPLbaNgtsgPIWaapawGGOEhwg-0Hn7KNEEl9dhofPtxOwYqaJqPcXTVng"
 }
