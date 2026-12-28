@@ -1,14 +1,14 @@
 {
   "format": 1,
   "appId": "hotel-desk-offline",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "minEmbeddedVersion": "2.0.0",
-  "bundleUrl": "bundles/hotel-desk-2.0.5.json",
-  "bundleSha256": "d53708c6755d2b23509a653ee7c400e168b9957cafb1a34fe1263ceff777b2c5",
-  "bundleSize": 728527,
-  "publishedAt": "2026-12-27T22:18:19.807Z",
-  "notes": "בדיקת עדכון מיידית בלי המתנה",
-  "issuedAt": "2026-12-27T22:18:19.807Z",
-  "expiresAt": "2027-06-25T22:18:19.807Z",
-  "signature": "AJFPVuB9X1vJVEF_hUHWFhBiSOST14oBixelh2g1BD64kDEoJFf_BVcCa2mud4Ph8D7LSPrBua7SZ9HXb4-NXg"
+  "bundleUrl": "bundles/hotel-desk-2.0.6.json",
+  "bundleSha256": "718f4a238ed8747a1bc6b6f42e1461539846caa27909794411f41ba824d82a81",
+  "bundleSize": 787711,
+  "publishedAt": "2026-12-28T12:29:17.043Z",
+  "notes": "צ׳אט כמו וואטסאפ וכרטיסיות בגובה אחיד",
+  "issuedAt": "2026-12-28T12:29:17.043Z",
+  "expiresAt": "2027-06-26T12:29:17.043Z",
+  "signature": "qdVQ9LuOZ0P635hEAhEFqRIcDDDgj068yp7_IOzN7QBOGaRMaRu32wAMSzUV-vbP2p9Bu28A_FnZa5WLh5oKdw"
 }
